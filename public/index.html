@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SuperScanner — Compará precios</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="ss-container" id="ss-container">
+    <div class="ss-search-bar">
+      <input type="text" id="ss-ean-input" placeholder="Ingresá el código de barras..." autocomplete="off" />
+      <button class="ss-btn-camera" id="ss-btn-camera" title="Escanear código de barras">
+        <i class="fas fa-camera"></i>
+      </button>
+    </div>
+    <button class="ss-btn-consultar" id="ss-btn-consultar" disabled>Comparar precios</button>
+    <div id="ss-reader" style="display:none;"></div>
+    <div id="ss-resultados" class="ss-resultados"></div>
+  </div>
+
+  <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+  <script src="/scanner.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "super-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Escáner de códigos de barras y comparador de precios (standalone, deploy en Vercel)",
+  "engines": {
+    "node": ">=18"
+  }
+}

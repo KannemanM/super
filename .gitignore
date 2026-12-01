@@ -1,0 +1,9 @@
+node_modules/
+.vercel/
+.DS_Store
+
+# Plugin legacy de WordPress (tiene su propio repo, no se despliega)
+super-scanner/
+
+# HTML de prueba legacy
+qr.html
