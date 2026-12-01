@@ -8,7 +8,15 @@
   <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
-  <div class="ss-container" id="ss-container">
+  <header class="ss-header">
+    <div class="ss-logo">
+      <i class="fas fa-barcode"></i>
+    </div>
+    <h1 class="ss-title">SuperScanner</h1>
+    <p class="ss-subtitle">Comparador de Precios</p>
+  </header>
+
+  <main class="ss-container" id="ss-container">
     <div class="ss-search-bar">
       <input type="text" id="ss-ean-input" placeholder="Ingresá el código de barras..." autocomplete="off" />
       <button class="ss-btn-camera" id="ss-btn-camera" title="Escanear código de barras">
@@ -18,7 +26,7 @@
     <button class="ss-btn-consultar" id="ss-btn-consultar" disabled>Comparar precios</button>
     <div id="ss-reader" style="display:none;"></div>
     <div id="ss-resultados" class="ss-resultados"></div>
-  </div>
+  </main>
 
   <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
   <script src="/scanner.js"></script>
